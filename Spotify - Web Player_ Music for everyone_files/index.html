@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="assets/icons8-spotify-logo-94.png" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="">Search</a>
+                </div>
+            </div>
+
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-option">
+                        <img src="assets/icons8-spotify-logo-94.png">
+                        <a href="">Your Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-box"></div>
+                <div class="box">
+                    <p class="box-p1">Create Your first playlist</p>
+                    <p class="box-p2">Its's easy, we'll help you</p>
+                    <button class="badge">Create playlist</button>
+                </div>
+                <div class="box-2">
+                    <p class="box-p1">Let's find some podcasts to follow</p>
+                    <p class="box-p2"> we'll keep you updated on new episodes</p>
+                    <button class="badge">Browser podcasts</button>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <img src="https://img.icons8.com/ios-glyphs/30/FFFFFF/back.png" alt="back" />
+                    <img src="https://img.icons8.com/ios-glyphs/30/FFFFFF/forward.png" class="hide" alt="forward" />
+                </div>
+
+                <div class="search-container">
+
+                    <input type="text" placeholder="What do you want to play?" class="search-input">
+
+
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge nav-item hide">Explore premium</button>
+                    <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down "
+                            style="margin-right: 5px;"></i>Install App</button>
+                    <i class="fa-solid fa-user nav-item"></i>
+                </div>
+            </div>
+
+            <h2>Recently Played</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="assets/tum ho.jpg " class="card-img">
+                    <p class="card-title">All Romantic Songs ❤️</p>
+                    <p class="card-info">India's ultimate love playlist &#10084;
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="assets/card 3.jpg " class="card-img">
+                    <p class="card-title"> Aashiqui 2 All song ❤️</p>
+                    <p class="card-info">Soulful tunes for the heart that has loved...</p>
+                </div>
+                <div class="card">
+                    <img src="assets/card4.jpg " class="card-img">
+                    <p class="card-title">Best of Sanam Teri Kasam ❤️</p>
+                    <p class="card-info">Get ready to cry and smile at the time!! &#10084;
+                    </p>
+                </div>
+            </div>
+
+            <h2>Top Trending songs</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="assets/marathi.jpg" class="card-img">
+                    <p class="card-title"> Shaky Shaky</p>
+                    <p class="card-info">Sanju Rathod, G-SPXRX;
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="assets/yoyo honey.jpeg " class="card-img">
+                    <p class="card-title"> Millionaire</p>
+                    <p class="card-info">Song: Yo Yo Honey Singh</p>
+                </div>
+                <div class="card">
+                    <img src="assets/ap.png " class="card-img">
+                    <p class="card-title">Thodi si Daru</p>
+                    <p class="card-info"> AP Dhillion &#10084;
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="assets/saiyara.jpg " class="card-img">
+                    <p class="card-title">Saiyaara</p>
+                    <p class="card-info">Saiyaara from (Saiyaara)</p>
+                </div>
+                <div class="card">
+                    <img src="assets/laal pari.jpg " class="card-img">
+                    <p class="card-title">Laal Pari</p>
+                    <p class="card-info">Laal Pari from (Housefull) </p>
+
+                </div>
+                <div class="card">
+                    <img src="assets/husn.jpg " class="card-img">
+                    <p class="card-title">husn</p>
+                    <p class="card-info">Anuv Jain &#10084; </p>
+
+                </div>
+                <div class="card">
+                    <img src="assets/sang rahiyo.jpeg " class="card-img">
+                    <p class="card-title">Sang Rahiyo</p>
+                    <p class="card-info">Jasleen Royal,Ujwal Kashyap</p>
+
+                </div>
+                <div class="card">
+                    <img src="assets/Sahiba.jpg " class="card-img">
+                    <p class="card-title">Sahiba</p>
+                    <p class="card-info">Jasleen Royal.stebin ben</p>
+                </div>
+            </div>
+            <h2>More of what you like</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="assets/bollydance1.jpg " class="card-img">
+                    <p class="card-title">Bollywood Dance Music</p>
+                    <p class="card-info"> Part ready the biggest bolyywood dance track...
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="assets/jab we meet.jpg " class="card-img">
+                    <p class="card-title">Nostalgic Hindi Song</p>
+                    <p class="card-info">Songs that took us back memories &#10084;</p>
+                </div>
+                <div class="card">
+                    <img src="assets/lofi.jpg " class="card-img">
+                    <p class="card-title">Lofi vibe</p>
+                    <p class="card-info">Inhale & Exhale to the beats of lofi</p>
+                </div>
+                <div class="card">
+                    <img src="assets/00's hindi.jpg" class="card-img">
+                    <p class="card-title">00's Love Hits</p>
+                    <p class="card-info">A cup of tea served with some 00's hits &#10084;
+                    </p>
+                </div>
+            </div>
+            <h2>Sad song 💔</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="assets/Main Rahoon Ya Na Rahoon (Guitar Chords) Video Tutorial.jpg " class="card-img">
+                    <p class="card-title">Bollywood hindi Sad Songs</p>
+                    <p class="card-info">Soothe your broken heart with these...</p>
+                </div>
+                <div class="card">
+                    <img src="assets/90's sad.jpg" class="card-img">
+                    <p class="card-title"> 90's sad Bollywood</p>
+                    <p class="card-info">Soulful tunes for the heart that has loved...</p>
+                </div>
+                <div class="card">
+                    <img src="assets/arijit-singh.jpg" class="card-img">
+                    <p class="card-title">Arijit Singh All Sad Songs</p>
+                    <p class="card-info">Get ready to cry!! 💔
+                </div>
+                <div class="card">
+                    <img src="assets/sad moment.jpg" class="card-img">
+                    <p class="card-title">Kabira (Encore)</p>
+                    <p class="card-info">Pritam,Harshdeep kaur,Arijit singh
+
+                </div>
+            </div>
+
+            <h2>Artists</h2>
+            <div class="cards-container">
+                <div class="card-1">
+                    <img src="assets/arijit.jpeg" class="card-img">
+                    <p class="card-title">Arijit Singh</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card-1">
+                    <img src="assets/kk.jpeg" class="card-img">
+                    <p class="card-title"> KK</p>
+                    <p class="card-info">Artist</p>
+                </div>
+                <div class="card-1">
+                    <img src="assets/sherya ghoshal.jpeg" class="card-img">
+                    <p class="card-title">Shreya Ghoshal</p>
+                    <p class="card-info">Artist</p>
+
+                </div>
+                <div class="card-1">
+                    <img src="assets/anuv jain.jpeg" class="card-img">
+                    <p class="card-title">Anuv Jain</p>
+                    <p class="card-info">Artist</p>
+                </div>
+
+            </div>
+
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="music-player">
+            <div class="album">
+                <img src="assets/tum ho.jpg">
+                <div class="album-para">
+                    <a class="album-para1">Tum ho </a><br>
+                    <a class="album-para2">Mohit Chauhan,Suzzane D'mello</a>
+                </div>
+                <i class="fa-solid fa-circle-plus"></i>
+            </div>
+            <div class="player">
+                <div class="player-controls">
+                    <i class="fa-solid fa-shuffle" ></i>
+                    <i class="fa-solid fa-backward-step"></i>
+                    <i class="fa-solid fa-circle-play" ></i>
+                    <i class="fa-solid fa-forward-step"></i>
+                    <i class="fa-solid fa-repeat"></i>
+
+                </div>
+                <div class="playback-bar">
+                    <span class="curr-time">0:00</span>
+                    <input type="range" min="0" max="100" class="progress-bar" step="1">
+                    <span class="tot-time">3:33</span>
+                </div>
+            </div>
+            <div class="controls">
+                <img width="20" height="20"
+                    src="https://img.icons8.com/external-tal-revivo-bold-tal-revivo/24/FFFFFF/external-music-playlist-library-of-multiple-artist-songs-music-bold-tal-revivo.png"
+                    alt="external-music-playlist-library-of-multiple-artist-songs-music-bold-tal-revivo" />
+                <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/FFFFFF/micro.png" alt="micro" />
+                <img width="20" height="20"
+                    src="https://img.icons8.com/external-isometric-vectorslab/68/FFFFFF/external-Music-Notes-camping-and-travelling-isometric-vectorslab-2.png"
+                    alt="external-Music-Notes-camping-and-travelling-isometric-vectorslab-2" />
+                <img width="20" height="20" src="https://img.icons8.com/ios/50/FFFFFF/music-library.png"
+                    alt="music-library" />
+                <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/FFFFFF/medium-volume.png"
+                    alt="medium-volume" />
+                <input type="range" min="0" max="5" class="volume-bar">
+                <img width="20" height="20" src="https://img.icons8.com/ios-filled/50/FFFFFF/shrink.png" alt="shrink" />
+                <img width="20" height="20"
+                    src="https://img.icons8.com/external-android-line-2px-amoghdesign/24/FFFFFF/external-expand-multimedia-line-24px-android-line-2px-amoghdesign-2.png"
+                    alt="external-expand-multimedia-line-24px-android-line-2px-amoghdesign-2" />
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
